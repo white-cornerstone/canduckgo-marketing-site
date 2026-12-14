@@ -6,7 +6,7 @@ export const landingCopy = {
     navCta: "立即下載",
     heroKicker: "廣東話筆劃學習遊戲",
     heroSub:
-      "跟住鴨仔一筆一劃學繁體字，再用讀、聽、寫、睇四種練習玩住溫習。專為 4–12 歲小朋友、同埋想學廣東話嘅大小朋友而設。",
+      "跟住鴨仔一筆一劃學繁體字，再用讀、聽、寫、睇四種練習、300 張 3D 認字卡同 7 款地圖小遊戲玩住溫習。專為 4–12 歲小朋友、同埋想學廣東話嘅大小朋友而設。",
     chipFree: "完全免費",
     chipNoAds: "無廣告",
     chipOffline: "離線可玩",
@@ -22,11 +22,11 @@ export const landingCopy = {
     stat1: "個學習階段",
     stat2: "常用繁體字",
     stat3: "關卡",
-    stat4: "款收藏貼紙",
+    stat4: "款地圖小遊戲",
     featKicker: "遊戲特色",
     featTitle: "玩住學，學住玩",
     featBody:
-      "由課堂學字，到讀、聽、寫、睇四式練習，再將學識嘅字帶入地圖小遊戲。每一步都互相接住，令溫習變成下一次探索嘅動力。",
+      "由課堂學字、翻認字卡，到讀、聽、寫、睇四式練習，再將學識嘅字帶入地圖小遊戲。每一步都互相接住，令溫習變成下一次探索嘅動力。",
     f1Title: "一筆一劃，真正學識",
     f1Body:
       "300 個常用繁體字都有清楚筆順示範、三階段描字、廣東話讀音、粵拼同英文意思；提示會慢慢淡出，等小朋友由跟住寫到自己寫。",
@@ -34,9 +34,24 @@ export const landingCopy = {
     featureLoopSteps: ["學新字", "讀・聽・寫・睇", "賺代幣", "地圖小遊戲"],
     featureHighlights: [
       [
+        "300 張認字卡，每隻字一個 3D 小場景",
+        "每隻字都有自己嘅 3D 場景、一個常用詞語同一句例句，全部有廣東話讀音；撳一下，場景就會將例句做出嚟。",
+        "廣得好認字卡：「馬」字配斑馬 3D 場景、詞語同例句",
+      ],
+      [
+        "完成地圖課程，解鎖 7 款小遊戲",
+        "筆劃切切樂、字音尋寶船、筆順搭橋隊、字形泡泡派對、鴨仔聲音火箭、聽寫救援隊同粵語點餐王，全部用返學過嘅字。練習賺代幣，再用代幣入場玩。",
+        "鴨仔聲音火箭小遊戲：讀出「雞」字令火箭衝過星門",
+      ],
+      [
         "四式練習，記得更實",
         "讀出嚟、聽得明、寫得啱、睇得熟；每種短練習都只會用返小朋友已經學過嘅字。",
         "廣得好地圖畫面，下方顯示讀、聽、寫、睇四種練習",
+      ],
+      [
+        "睇圖記字，認字更直覺",
+        "全新「睇」練習：先一齊睇圖畫同個字，再收埋個字，睇住圖畫揀返啱嘅字，將字形同意思連埋一齊記。",
+        "廣得好「睇」練習：睇圖畫揀返啱嘅字",
       ],
       [
         "廣東話跟讀，即時有回應",
@@ -44,19 +59,14 @@ export const landingCopy = {
         "廣得好廣東話跟讀練習畫面",
       ],
       [
-        "練習賺代幣，解鎖新玩法",
-        "完成練習可以賺代幣，再用已學字挑戰筆劃切切樂；家長亦可設定每日代幣上限。",
-        "完成廣得好練習後獲得代幣嘅畫面",
+        "家長報告睇到學習走勢",
+        "最近 7 日練習趨勢、首次答啱率，同讀、聽、寫、睇能力分佈都一目了然；iPad 上睇得更清楚，仲可以匯出 PDF。",
+        "廣得好家長學習報告畫面",
       ],
       [
         "一部機，最多六個小朋友",
         "每個學習檔案都有自己嘅鴨仔、星星、貼紙、已學字同代幣紀錄，兄弟姊妹唔會撈亂進度。",
         "廣得好管理小朋友學習檔案畫面",
-      ],
-      [
-        "家長報告睇到學習走勢",
-        "最近 7 日練習趨勢、首次答啱率，同讀、聽、寫、睇能力分佈都一目了然。",
-        "廣得好家長學習報告畫面",
       ],
       [
         "地圖會同學習一齊成長",
@@ -76,11 +86,11 @@ export const landingCopy = {
       "代幣紀錄同學習路線",
     ],
     featureCompatibility:
-      "跟讀練習需要支援裝置內廣東話語音辨識嘅裝置；其他課堂、練習同遊戲繼續可以完全離線玩。",
+      "跟讀練習同鴨仔聲音火箭需要支援裝置內廣東話語音辨識嘅裝置；其他課堂、練習同遊戲繼續可以完全離線玩。",
     mapKicker: "學習地圖",
     mapTitle: "一島一主題，四個階段慢慢升",
     mapBody:
-      "課程參考香港教育局字詞表深淺，分做四個階段。每個階段係一塊大地圖：數字、家庭、動物、食物等主題島隨階段重複出現、逐級加深。完成成個階段，仲有畢業慶祝同徽章！",
+      "課程參考香港教育局字詞表深淺，分做四個階段。每個階段係一塊大地圖：數字、家庭、動物、食物等主題島隨階段重複出現、逐級加深。沿路完成課程會解鎖新嘅地圖小遊戲；完成成個階段，仲有畢業慶祝同徽章！",
     stages: [
       ["階段一", "起步", "最常見、筆劃最簡單嘅字，一寫就上手。"],
       ["階段二", "日常", "生活常用字詞，主題島再嚟一次、深一級。"],
@@ -131,20 +141,20 @@ export const landingCopy = {
       ["離線完全可玩", "飛機上、車上都玩到，唔使 Wi-Fi、唔使擔心數據。"],
       [
         "家長角落",
-        "每個小朋友都有獨立報告：最近 7 日趨勢、首次答啱率、四式練習分佈同代幣紀錄。外部連結一律有家長門控。",
+        "每個小朋友都有獨立報告：最近 7 日趨勢、首次答啱率、四式練習分佈同代幣紀錄；家長可以喺裝置上匯出 PDF，自己決定同邊個分享。外部連結一律有家長門控。",
       ],
     ],
     parentCaption: "遊戲入面嘅學習報告畫面",
     priceKicker: "收費說明",
     priceTitle: "基本學習階段，全部免費",
     priceBody:
-      "所有主題島、筆劃練習、聽音揀字、配對遊戲同貼紙簿都包晒。唔使註冊、唔使入信用卡，更加唔會玩到一半突然叫你課金。",
+      "所有主題島、筆劃練習、讀聽寫睇練習、認字卡、地圖小遊戲同貼紙簿都包晒。唔使註冊、唔使入信用卡，更加唔會玩到一半突然叫你課金。",
     priceChips: ["唔使註冊", "唔使信用卡", "冇強制付費解鎖"],
     faqTitle: "常見問題",
     faqs: [
       [
         "真係完全免費？",
-        "係。基本學習階段嘅所有內容——主題島、筆劃練習、小遊戲、貼紙簿——全部免費，冇廣告，亦唔會逼你註冊或者付費先玩到。",
+        "係。基本學習階段嘅所有內容——主題島、筆劃練習、認字卡、地圖小遊戲、貼紙簿——全部免費，冇廣告，亦唔會逼你註冊或者付費先玩到。",
       ],
       [
         "啱咩年齡玩？",
@@ -164,7 +174,7 @@ export const landingCopy = {
       ],
       [
         "小朋友會學到啲咩？",
-        "300 幾隻常用繁體字嘅筆順、廣東話讀音（粵拼）同英文意思，按香港教育局字詞表深淺分四個階段循序漸進。",
+        "300 隻常用繁體字嘅筆順、廣東話讀音（粵拼）同英文意思；每隻字仲有一個常用詞語同一句例句，按香港教育局字詞表深淺分四個階段循序漸進。",
       ],
       [
         "幾時推出？",
@@ -191,7 +201,7 @@ export const landingCopy = {
     navCta: "Download now",
     heroKicker: "A CANTONESE STROKE-ORDER GAME",
     heroSub:
-      "Learn traditional Chinese stroke by stroke, then practise by reading, listening, writing and looking. Made for kids aged 4–12 and Cantonese learners of any age.",
+      "Learn traditional Chinese stroke by stroke, then practise by reading, listening, writing and looking, with 300 3D word cards and 7 map mini-games. Made for kids aged 4–12 and Cantonese learners of any age.",
     chipFree: "Completely free",
     chipNoAds: "No ads",
     chipOffline: "Works offline",
@@ -207,11 +217,11 @@ export const landingCopy = {
     stat1: "learning stages",
     stat2: "common characters",
     stat3: "levels",
-    stat4: "stickers to collect",
+    stat4: "map mini-games",
     featKicker: "FEATURES",
     featTitle: "Play to learn, learn to play",
     featBody:
-      "Lessons lead into reading, listening, writing and recognition practice, then learned characters come alive in map mini-games. Every step feeds the next discovery.",
+      "Lessons and word cards lead into reading, listening, writing and recognition practice, then learned characters come alive in map mini-games. Every step feeds the next discovery.",
     f1Title: "Build real confidence, one stroke at a time",
     f1Body:
       "All 300 traditional characters include a clear stroke-order demo, three-stage tracing, Cantonese audio, Jyutping and an English meaning. Guidance fades until learners can write independently.",
@@ -224,9 +234,24 @@ export const landingCopy = {
     ],
     featureHighlights: [
       [
+        "300 word cards, each with its own 3D scene",
+        "Every character has a 3D scene, a common word and an example sentence, all with Cantonese audio. Tap the scene and it acts the sentence out.",
+        "CanDuckGo word card for 馬 (horse) with a 3D zebra scene, word and example sentence",
+      ],
+      [
+        "Finish map lessons to unlock 7 mini-games",
+        "Stroke Slice, Sound Treasure, Stroke Bridge Crew, Glyph Bubble Party, Duck Voice Rocket, Dictation Rescue Crew and Cantonese Order Rush all use characters the learner already knows. Practice earns tokens to play.",
+        "Duck Voice Rocket: reading 雞 aloud boosts the rocket through a star gate",
+      ],
+      [
         "Four ways to make learning stick",
         "Read it, hear it, write it and recognise it. Every short practice uses characters the learner has already met.",
         "CanDuckGo map with Read, Listen, Write and Look practice modes",
+      ],
+      [
+        "Look at the picture, remember the character",
+        "In the new Look practice, a picture and its character appear together. Then the character hides, and learners pick it back from three choices, linking how it looks to what it means.",
+        "CanDuckGo Look practice: pick the character that matches the picture",
       ],
       [
         "Read Cantonese aloud and get a response",
@@ -234,19 +259,14 @@ export const landingCopy = {
         "Cantonese read-aloud practice in CanDuckGo",
       ],
       [
-        "Practise, earn tokens, unlock new play",
-        "Practice earns tokens for Stroke Slice, a mini-game powered by learned characters. Parents can set a daily token limit too.",
-        "CanDuckGo practice completion screen awarding tokens",
+        "Parent reports that show the learning story",
+        "See seven-day activity trends, first-try accuracy and the balance across reading, listening, writing and looking. Now clearer on iPad, with PDF export.",
+        "CanDuckGo parent learning report",
       ],
       [
         "Up to six learners on one device",
         "Each learner gets their own duck, stars, stickers, learned characters and token history, so siblings never mix up progress.",
         "CanDuckGo learner profile management screen",
-      ],
-      [
-        "Parent reports that show the learning story",
-        "See seven-day activity trends, first-try accuracy and the balance across reading, listening, writing and looking.",
-        "CanDuckGo parent learning report",
       ],
       [
         "A map that grows with every lesson",
@@ -266,11 +286,11 @@ export const landingCopy = {
       "Token history and learning path",
     ],
     featureCompatibility:
-      "Read-aloud practice requires a device with on-device Cantonese speech recognition. All other lessons, practice modes and games remain fully playable offline.",
+      "Read-aloud practice and Duck Voice Rocket require a device with on-device Cantonese speech recognition. All other lessons, practice modes and games remain fully playable offline.",
     mapKicker: "LEARNING MAP",
     mapTitle: "One island per theme, four stages up",
     mapBody:
-      "The curriculum follows the difficulty bands of Hong Kong's EDB word lists across four stages. Each stage is a big island map: themes like numbers, family, animals and food come back at every stage, one level deeper. Finish a whole stage and there's a graduation party with a badge!",
+      "The curriculum follows the difficulty bands of Hong Kong's EDB word lists across four stages. Each stage is a big island map: themes like numbers, family, animals and food come back at every stage, one level deeper. Lessons along the way unlock new map mini-games, and finishing a whole stage brings a graduation party with a badge!",
     stages: [
       [
         "Stage 1",
@@ -340,20 +360,20 @@ export const landingCopy = {
       ],
       [
         "Parent corner",
-        "Each learner has a separate report with seven-day trends, first-try accuracy, four-skill practice balance and token history. All external links sit behind a parental gate.",
+        "Each learner has a separate report with seven-day trends, first-try accuracy, four-skill practice balance and token history. Parents can export it as a PDF on the device and choose who to share it with. All external links sit behind a parental gate.",
       ],
     ],
     parentCaption: "The in-game learning report",
     priceKicker: "PRICING",
     priceTitle: "The core learning stages are all free",
     priceBody:
-      "Every theme island, stroke practice, listening game, matching game and the sticker book — all included. No sign-up, no credit card, and no surprise paywall halfway through.",
+      "Every theme island, stroke practice, read-listen-write-look practice, word card, map mini-game and the sticker book — all included. No sign-up, no credit card, and no surprise paywall halfway through.",
     priceChips: ["No sign-up", "No credit card", "No forced unlocks"],
     faqTitle: "FAQ",
     faqs: [
       [
         "Is it really free?",
-        "Yes. Everything in the core learning stages — theme islands, stroke practice, mini-games, the sticker book — is free, with no ads and no forced sign-up or payment.",
+        "Yes. Everything in the core learning stages — theme islands, stroke practice, word cards, map mini-games, the sticker book — is free, with no ads and no forced sign-up or payment.",
       ],
       [
         "What ages is it for?",
@@ -373,7 +393,7 @@ export const landingCopy = {
       ],
       [
         "What will my child learn?",
-        "Stroke order for 300+ common traditional characters, Cantonese pronunciation (Jyutping) and English meanings, progressing through four stages based on the HK EDB word lists.",
+        "Stroke order for 300 common traditional characters, Cantonese pronunciation (Jyutping) and English meanings, plus a common word and an example sentence for each, progressing through four stages based on the HK EDB word lists.",
       ],
       [
         "When does it launch?",
