@@ -519,7 +519,7 @@ export const privacyCopy = {
   zh: {
     back: "返回",
     title: "私隱政策",
-    updated: "最後更新：2026 年 7 月 18 日",
+    updated: "最後更新：2026 年 12 月 14 日",
     summary:
       "簡單講：廣得好唔會接收或收集個人資料。冇廣告、冇追蹤、冇第三方分析。可選暱稱同學習進度只儲存喺你部裝置入面。",
     contactLine: "WHITE CORNERSTONE PTY LTD 私隱聯絡：",
@@ -530,7 +530,7 @@ export const privacyCopy = {
       ],
       [
         "2. 我哋收集啲乜",
-        "App 冇註冊、冇登入，亦唔會要求電郵、電話、位置、生日、性別、學校或家長帳戶。家長可以為每個本機學習檔案輸入一個可選暱稱；WHITE CORNERSTONE PTY LTD 唔會接收或存取呢個暱稱。\n\n每部裝置最多有 6 個學習檔案。暱稱同學習進度（星星、完成關卡、貼紙、已學字）只儲存喺你部裝置本機，唔會上傳到任何伺服器。刪除 app 即會一併刪除所有本機學習檔案。",
+        "App 冇註冊、冇登入，亦唔會要求電郵、電話、位置、生日、性別、學校或家長帳戶。家長可以為每個本機學習檔案輸入一個可選暱稱；WHITE CORNERSTONE PTY LTD 唔會接收或存取呢個暱稱。\n\n每部裝置最多有 6 個學習檔案。暱稱同學習進度（星星、完成關卡、貼紙、已學字）只儲存喺你部裝置本機，唔會上傳到任何伺服器。刪除 app 即會一併刪除所有本機學習檔案。\n\n家長可以喺「家長角落」將學習報告匯出做 PDF（可以揀唔顯示暱稱），再用裝置嘅分享功能傳送、儲存或者打印。份檔案係喺裝置上面產生，只會去家長自己揀嘅地方；我哋唔會收到呢份報告。",
       ],
       [
         "3. 廣告同追蹤",
@@ -561,7 +561,7 @@ export const privacyCopy = {
   en: {
     back: "Back",
     title: "Privacy Policy",
-    updated: "Last updated: 18 July 2026",
+    updated: "Last updated: 14 December 2026",
     summary:
       "In short: CanDuckGo does not receive or collect personal data. No ads, no tracking, no third-party analytics. Optional nicknames and learning progress stay only on your device.",
     contactLine: "Privacy contact for WHITE CORNERSTONE PTY LTD:",
@@ -572,7 +572,7 @@ export const privacyCopy = {
       ],
       [
         "2. What we collect",
-        "The app has no registration or login and does not ask for an email address, phone number, location, date of birth, gender, school or parent account. A parent may enter an optional nickname for each local learner profile; WHITE CORNERSTONE PTY LTD does not receive or have access to that nickname.\n\nEach device supports up to 6 learner profiles. Nicknames and learning progress (stars, completed levels, stickers and learned characters) are stored locally on your device only and are never uploaded to any server. Deleting the app deletes all local learner profiles with it.",
+        "The app has no registration or login and does not ask for an email address, phone number, location, date of birth, gender, school or parent account. A parent may enter an optional nickname for each local learner profile; WHITE CORNERSTONE PTY LTD does not receive or have access to that nickname.\n\nEach device supports up to 6 learner profiles. Nicknames and learning progress (stars, completed levels, stickers and learned characters) are stored locally on your device only and are never uploaded to any server. Deleting the app deletes all local learner profiles with it.\n\nIn the Parent Corner, a parent can export the learning report as a PDF (with the option to leave out the nickname) and send, save or print it with the device’s share sheet. The file is created on the device and goes only where the parent chooses; we do not receive it.",
       ],
       [
         "3. Ads and tracking",
