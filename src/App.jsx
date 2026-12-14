@@ -192,13 +192,17 @@ function Hero({ t }) {
 }
 
 const featureHighlightImages = [
+  "assets/features/word-cards.webp?v=1",
+  "assets/features/map-games.webp?v=1",
   "assets/features/practice-modes.webp?v=2",
+  "assets/features/look-practice.webp?v=1",
   "assets/features/read-aloud.webp?v=2",
-  "assets/features/earn-tokens.webp?v=2",
-  "assets/features/learner-profiles.webp?v=2",
   null,
+  "assets/features/learner-profiles.webp?v=2",
   "assets/features/growing-map.webp?v=2",
 ];
+
+const parentReportFeatureIndex = featureHighlightImages.indexOf(null);
 
 const parentReportImages = [
   "assets/features/parent-report-overview.webp?v=2",
@@ -207,7 +211,7 @@ const parentReportImages = [
 ];
 
 const featureModalImages = featureHighlightImages.map((image, index) =>
-  index === 4 ? parentReportImages[0] : image,
+  index === parentReportFeatureIndex ? parentReportImages[0] : image,
 );
 
 function ParentReportGallery({ t }) {
@@ -338,9 +342,9 @@ function FeatureModal({ t, activeFeature, onChange, onClose }) {
 function Belief({ t }) {
   const stats = [
     ["4", t.stat1],
-    ["300+", t.stat2],
+    ["300", t.stat2],
     ["100+", t.stat3],
-    ["30", t.stat4],
+    ["7", t.stat4],
   ];
   return (
     <section className="belief section-pad">
@@ -416,7 +420,7 @@ function Features({ t }) {
             return (
               <article className="feature-highlight-card reveal-on-scroll" key={title}>
                 <div className="feature-highlight-card__media">
-                  {index === 4 ? (
+                  {index === parentReportFeatureIndex ? (
                     <ParentReportGallery t={t} />
                   ) : (
                     <img
