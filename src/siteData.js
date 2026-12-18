@@ -136,7 +136,7 @@ export const landingCopy = {
       ],
       [
         "資料留喺裝置",
-        "我哋唔會接收或收集個人資料；可選暱稱同學習進度只儲存喺本機，唔會上傳。",
+        "我哋唔會接收或收集個人資料；可選暱稱同學習進度儲存喺本機，唔會上傳畀我哋。家長可以自選開 iCloud 同步，資料只會去家長自己嘅 iCloud。",
       ],
       ["離線完全可玩", "飛機上、車上都玩到，唔使 Wi-Fi、唔使擔心數據。"],
       [
@@ -162,11 +162,11 @@ export const landingCopy = {
       ],
       [
         "要唔要上網先玩到？",
-        "唔使。落咗 app 之後離線完全可玩，進度儲存喺裝置入面，唔會上傳。跟讀練習會用支援裝置內置嘅廣東話語音辨識。",
+        "唔使。落咗 app 之後離線完全可玩，進度儲存喺裝置入面，唔會上傳畀我哋。跟讀練習會用支援裝置內置嘅廣東話語音辨識。",
       ],
       [
         "屋企有幾個小朋友，可以分開進度嗎？",
-        "可以。每部裝置最多有 6 個小朋友學習檔案，各自保存星星、關卡、貼紙同已學字。家長可加可選暱稱，全部資料仍然只留喺裝置。",
+        "可以。每部裝置最多有 6 個小朋友學習檔案，各自保存星星、關卡、貼紙同已學字。家長可加可選暱稱，全部資料留喺裝置；想喺另一部機繼續，可以喺家長角落用 QR code 搬進度，或者喺 iPhone／iPad 開 iCloud 同步。",
       ],
       [
         "支援咩裝置？",
@@ -352,7 +352,7 @@ export const landingCopy = {
       ],
       [
         "Data stays on device",
-        "We do not receive or collect personal data. Optional nicknames and learning progress stay on the device and are never uploaded.",
+        "We do not receive or collect personal data. Optional nicknames and learning progress stay on the device and are never sent to us. Parents can opt in to iCloud sync, which keeps a copy only in their own iCloud.",
       ],
       [
         "Fully playable offline",
@@ -381,11 +381,11 @@ export const landingCopy = {
       ],
       [
         "Do I need internet to play?",
-        "No. Once installed, the game is fully playable offline and progress stays on the device without being uploaded. Read-aloud practice uses supported devices’ built-in Cantonese speech recognition.",
+        "No. Once installed, the game is fully playable offline and progress stays on the device and is never sent to us. Read-aloud practice uses supported devices’ built-in Cantonese speech recognition.",
       ],
       [
         "Can siblings keep separate progress?",
-        "Yes. Each device supports up to 6 learner profiles, with separate stars, levels, stickers and learned characters. Optional nicknames and all profile data stay on the device.",
+        "Yes. Each device supports up to 6 learner profiles, with separate stars, levels, stickers and learned characters. Optional nicknames and all profile data stay on the device; to carry on elsewhere, a parent can move progress with QR codes from the Parent Corner, or turn on iCloud sync on iPhone and iPad.",
       ],
       [
         "Which devices are supported?",
@@ -539,9 +539,9 @@ export const privacyCopy = {
   zh: {
     back: "返回",
     title: "私隱政策",
-    updated: "最後更新：2026 年 12 月 14 日",
+    updated: "最後更新：2026 年 12 月 18 日",
     summary:
-      "簡單講：廣得好唔會接收或收集個人資料。冇廣告、冇追蹤、冇第三方分析。可選暱稱同學習進度只儲存喺你部裝置入面。",
+      "簡單講：廣得好唔會接收或收集個人資料。冇廣告、冇追蹤、冇第三方分析。可選暱稱同學習進度儲存喺你部裝置入面；家長自選開啟 iCloud 同步，先會喺家長自己嘅 iCloud 多存一份，我哋都存取唔到。",
     contactLine: "WHITE CORNERSTONE PTY LTD 私隱聯絡：",
     sections: [
       [
@@ -550,7 +550,7 @@ export const privacyCopy = {
       ],
       [
         "2. 我哋收集啲乜",
-        "App 冇註冊、冇登入，亦唔會要求電郵、電話、位置、生日、性別、學校或家長帳戶。家長可以為每個本機學習檔案輸入一個可選暱稱；WHITE CORNERSTONE PTY LTD 唔會接收或存取呢個暱稱。\n\n每部裝置最多有 6 個學習檔案。暱稱同學習進度（星星、完成關卡、貼紙、已學字）只儲存喺你部裝置本機，唔會上傳到任何伺服器。刪除 app 即會一併刪除所有本機學習檔案。\n\n家長可以喺「家長角落」將學習報告匯出做 PDF（可以揀唔顯示暱稱），再用裝置嘅分享功能傳送、儲存或者打印。份檔案係喺裝置上面產生，只會去家長自己揀嘅地方；我哋唔會收到呢份報告。",
+        "App 冇註冊、冇登入，亦唔會要求電郵、電話、位置、生日、性別、學校或家長帳戶。家長可以為每個本機學習檔案輸入一個可選暱稱；WHITE CORNERSTONE PTY LTD 唔會接收或存取呢個暱稱。\n\n每部裝置最多有 6 個學習檔案。暱稱同學習進度（星星、完成關卡、貼紙、已學字、認字卡同練習紀錄）預設只儲存喺你部裝置本機，唔會上傳到我哋或者任何第三方嘅伺服器。刪除 app 即會一併刪除所有本機學習檔案（iCloud 入面嘅副本見第 5 節）。\n\n家長可以喺「家長角落」用「搬進度」，將一個小朋友嘅暱稱同學習進度由一部裝置搬去另一部：一部機輪住顯示 QR code，另一部用相機掃描。過程只喺兩部機之間面對面進行，唔使上網，資料唔會經過我哋。相機只喺掃描期間使用，影像唔會儲存或上載。\n\n家長可以喺「家長角落」將學習報告匯出做 PDF（可以揀唔顯示暱稱），再用裝置嘅分享功能傳送、儲存或者打印。份檔案係喺裝置上面產生，只會去家長自己揀嘅地方；我哋唔會收到呢份報告。",
       ],
       [
         "3. 廣告同追蹤",
@@ -561,8 +561,8 @@ export const privacyCopy = {
         "廣得好嘅目標用戶包括 4–12 歲兒童。我哋唔會在知情下收集兒童嘅任何個人資料。App 內所有外部連結（例如去本網站）都設有家長門控（parental gate），需要成人操作先可以打開。",
       ],
       [
-        "5. 雲端同步（將來功能，自願開啟）",
-        "將來如果推出跨裝置進度同步，會係完全自願（opt-in），並且必須由家長主動開啟。我哋會喺開啟前清楚說明會同步邊啲學習檔案資料、儲存位置同刪除方法，並更新本政策。喺你冇主動開啟之前，一切數據都只留喺裝置本機。",
+        "5. iCloud 同步（iPhone／iPad，自願開啟）",
+        "iCloud 同步預設關閉，要由家長喺「家長角落」→「管理小朋友」主動開啟。開啟之後，學習檔案（包括暱稱同學習進度）會經 Apple 嘅 iCloud 鍵值儲存（iCloud key-value storage），喺登入同一個 Apple 帳戶嘅 iPhone／iPad 之間同步。資料儲存喺你自己嘅 iCloud 帳戶，受 Apple 嘅私隱政策保障；WHITE CORNERSTONE PTY LTD 冇任何伺服器參與，亦存取唔到呢啲資料。\n\n你可以隨時喺同一頁關閉同步。開住同步時喺家長角落重設或者刪除學習檔案，會一併套用到 iCloud 同其他裝置。關閉同步之後，iCloud 入面最後一份副本會保留；如要清除，請先開住同步，再喺家長角落刪除相關學習檔案。Android 版冇雲端同步。",
       ],
       [
         "6. 網站（canduckgo.com）",
@@ -570,20 +570,20 @@ export const privacyCopy = {
       ],
       [
         "7. 資料刪除同你嘅權利",
-        "本機學習檔案：喺 app 內「家長角落」可以逐個重設或永久刪除；刪除 app 亦會清除所有本機學習檔案。\n\n你有權查詢我哋持有嘅關於你嘅資料（如有）、要求更正或刪除。我哋會喺合理時間內回覆。",
+        "本機學習檔案：喺 app 內「家長角落」可以逐個重設或永久刪除；刪除 app 亦會清除所有本機學習檔案。開咗 iCloud 同步嘅話，刪除方法見第 5 節。\n\n你有權查詢我哋持有嘅關於你嘅資料（如有）、要求更正或刪除。我哋會喺合理時間內回覆。",
       ],
       [
         "8. 政策更新",
-        "如果私隱做法有改變，我哋會更新本頁並修改頁頂嘅「最後更新」日期。重大改變（例如推出雲端同步）會喺 app 內同網站顯著位置提示。",
+        "如果私隱做法有改變，我哋會更新本頁並修改頁頂嘅「最後更新」日期。重大改變會喺 app 內同網站顯著位置提示。",
       ],
     ],
   },
   en: {
     back: "Back",
     title: "Privacy Policy",
-    updated: "Last updated: 14 December 2026",
+    updated: "Last updated: 18 December 2026",
     summary:
-      "In short: CanDuckGo does not receive or collect personal data. No ads, no tracking, no third-party analytics. Optional nicknames and learning progress stay only on your device.",
+      "In short: CanDuckGo does not receive or collect personal data. No ads, no tracking, no third-party analytics. Optional nicknames and learning progress stay on your device; only if a parent turns on iCloud sync is a copy also kept in the parent’s own iCloud, which we cannot access.",
     contactLine: "Privacy contact for WHITE CORNERSTONE PTY LTD:",
     sections: [
       [
@@ -592,7 +592,7 @@ export const privacyCopy = {
       ],
       [
         "2. What we collect",
-        "The app has no registration or login and does not ask for an email address, phone number, location, date of birth, gender, school or parent account. A parent may enter an optional nickname for each local learner profile; WHITE CORNERSTONE PTY LTD does not receive or have access to that nickname.\n\nEach device supports up to 6 learner profiles. Nicknames and learning progress (stars, completed levels, stickers and learned characters) are stored locally on your device only and are never uploaded to any server. Deleting the app deletes all local learner profiles with it.\n\nIn the Parent Corner, a parent can export the learning report as a PDF (with the option to leave out the nickname) and send, save or print it with the device’s share sheet. The file is created on the device and goes only where the parent chooses; we do not receive it.",
+        "The app has no registration or login and does not ask for an email address, phone number, location, date of birth, gender, school or parent account. A parent may enter an optional nickname for each local learner profile; WHITE CORNERSTONE PTY LTD does not receive or have access to that nickname.\n\nEach device supports up to 6 learner profiles. By default, nicknames and learning progress (stars, completed levels, stickers, learned characters, word cards and practice history) are stored locally on your device only and are never uploaded to our servers or any third party’s. Deleting the app deletes all local learner profiles with it (for copies in iCloud, see section 5).\n\nIn the Parent Corner, a parent can use “Move progress” to carry one learner’s nickname and progress from one device to another: one device shows a looping series of QR codes and the other scans them with its camera. This happens only between the two devices, face to face, with no internet connection, and the data never passes through us. The camera is used only while scanning; images are never saved or uploaded.\n\nIn the Parent Corner, a parent can export the learning report as a PDF (with the option to leave out the nickname) and send, save or print it with the device’s share sheet. The file is created on the device and goes only where the parent chooses; we do not receive it.",
       ],
       [
         "3. Ads and tracking",
@@ -603,8 +603,8 @@ export const privacyCopy = {
         "CanDuckGo is designed for children aged 4–12. We do not knowingly collect any personal data from children. All external links inside the app (for example to this website) sit behind a parental gate that requires an adult to operate.",
       ],
       [
-        "5. Cloud sync (future, opt-in only)",
-        "If cross-device progress sync is introduced in the future, it will be strictly opt-in and must be enabled by a parent. We will clearly explain which learner-profile data would be synced, where it is stored and how to delete it before you enable sync — and update this policy. Until you actively opt in, all data stays on the device.",
+        "5. iCloud sync (iPhone and iPad, opt-in only)",
+        "iCloud sync is off by default and must be turned on by a parent in Parent Corner → Manage Profiles. Once on, learner profiles (including nicknames and learning progress) are synced through Apple’s iCloud key-value storage between iPhones and iPads signed in to the same Apple Account. The data is stored in your own iCloud account and is covered by Apple’s privacy policy; WHITE CORNERSTONE PTY LTD runs no server for this and cannot access the data.\n\nYou can turn sync off at any time on the same page. Resetting or deleting a learner profile in the Parent Corner while sync is on also applies to iCloud and your other devices. After sync is turned off, the last copy stays in iCloud; to clear it, turn sync on and then delete the learner profiles in the Parent Corner. The Android version has no cloud sync.",
       ],
       [
         "6. The website (canduckgo.com)",
@@ -612,11 +612,11 @@ export const privacyCopy = {
       ],
       [
         "7. Data deletion and your rights",
-        "Local learner profiles can be reset or permanently deleted one at a time in the in-app Parent Corner. Deleting the app clears every local learner profile.\n\nYou have the right to ask what data we hold about you (if any), and to request correction or deletion. We will respond within a reasonable time.",
+        "Local learner profiles can be reset or permanently deleted one at a time in the in-app Parent Corner. Deleting the app clears every local learner profile. If iCloud sync is on, see section 5 for how to delete the iCloud copy.\n\nYou have the right to ask what data we hold about you (if any), and to request correction or deletion. We will respond within a reasonable time.",
       ],
       [
         "8. Changes to this policy",
-        "If our privacy practices change, we will update this page and revise the “Last updated” date above. Significant changes (such as launching cloud sync) will be announced prominently in the app and on the website.",
+        "If our privacy practices change, we will update this page and revise the “Last updated” date above. Significant changes will be announced prominently in the app and on the website.",
       ],
     ],
   },
